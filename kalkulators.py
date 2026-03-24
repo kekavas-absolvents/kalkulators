@@ -40,6 +40,12 @@ def btnCommand(command):
     e.delete(0,END)
     return 0
 
+def Clear():
+    e.delete(0,END)
+    num1=0
+    mathOp=""
+    return 0
+
 #==============================================================================
 btn0=Button(mansLogs, text="0",padx="40",pady="20", command=lambda:btnClick(0))
 btn1=Button(mansLogs, text="1",padx="40",pady="20", command=lambda:btnClick(1))
@@ -54,7 +60,7 @@ btn9=Button(mansLogs, text="9",padx="40",pady="20", command=lambda:btnClick(9))
 btnSum=Button(mansLogs, text="+",padx="40",pady="20",command=lambda:btnCommand("+"))
 btnSub=Button(mansLogs,text="-",padx="40",pady="20",command=lambda:btnCommand("-"))
 btnEq=Button(mansLogs,text="=",padx="40",pady="20", command=Equals)
-btnCl=Button(mansLogs,text="C",padx="40",pady="20")
+btnCl=Button(mansLogs,text="C",padx="40",pady="20", command=Clear)
 btnMu=Button(mansLogs,text="*",padx="40",pady="20",command=lambda:btnCommand("*"))
 btnDi=Button(mansLogs,text="/",padx="40",pady="20",command=lambda:btnCommand("/"))
 
